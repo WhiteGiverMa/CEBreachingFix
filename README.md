@@ -1,3 +1,6 @@
+> **开发已迁移，本仓库封存保留历史。** 最新源码与后续维护请访问 [rimmaid-patches/CEBreachingFix](https://github.com/WhiteGiverMa/rimmaid-patches/tree/main/mods/CEBreachingFix)。原有提交、标签和文件仍保留。
+> Development has moved to [rimmaid-patches/CEBreachingFix](https://github.com/WhiteGiverMa/rimmaid-patches/tree/main/mods/CEBreachingFix). This repository is archived for its existing history.
+
 # CE Breaching Fix
 
 Combat Extended 本地兼容补丁：修复破墙袭击对墙/山体目标的 LoS 与施法位链路问题。
